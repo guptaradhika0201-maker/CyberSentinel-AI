@@ -1,0 +1,32 @@
+# Backend
+fastapi
+uvicorn
+python-multipart
+pydantic
+python-dotenv
+
+# AI and LLM
+google-genai
+langchain
+langgraph
+ollama
+
+# RAG and embeddings
+sentence-transformers
+qdrant-client
+
+# Data processing
+pandas
+numpy
+pymupdf
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Frontend
+streamlit
+
+# Testing
+pytest
+httpx
