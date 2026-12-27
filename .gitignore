@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Environment files
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Large datasets
+datasets/raw/
+datasets/processed/
