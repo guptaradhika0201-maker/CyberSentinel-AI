@@ -1,0 +1,3 @@
+services:
+  # Backend, frontend and database services
+  # will be configured as development progresses.
