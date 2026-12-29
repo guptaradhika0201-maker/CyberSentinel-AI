@@ -241,3 +241,16 @@ __marimo__/
 # Large datasets
 datasets/raw/
 datasets/processed/
+
+# CyberSentinel AI project exclusions
+.venv/
+*.pyc
+*.bak
+.cybersentinel-recovery/
+workflow_runs/
+reports/
+app_v1_backup.py
+/Untitled*.ipynb
+*.joblib
+*.pkl
+*.npy
